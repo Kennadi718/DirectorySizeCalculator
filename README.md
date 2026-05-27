@@ -14,3 +14,4 @@ A command-line file system simulator that supports navigation and recursive dire
 ```bash
 javac *.java
 java Main
+(in terminal)
